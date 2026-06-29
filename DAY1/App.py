@@ -1,0 +1,11 @@
+N=3
+C50=N//50
+N=N%50
+C20=N//20
+N=N%20
+C2=N//2
+N=N%2
+C1=N//1
+N=N%1
+count=C50+C20+C1+C2
+print(count)

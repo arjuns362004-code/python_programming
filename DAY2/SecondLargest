@@ -1,0 +1,9 @@
+a=int(input("enter the value: "))
+b=int(input("enter the value: "))
+c=int(input("enter the value: "))
+if (a>=b and b>=c) or (b>=c and b<=a):
+    print("B is second largest")
+elif (c>=b and c<=a) or (c>=a and c<=b):
+    print("c is second largest")
+else:
+    print("a is second largest")
